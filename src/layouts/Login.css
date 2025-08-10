@@ -1,0 +1,39 @@
+.p-password-input {
+    width: 100% !important;
+}
+
+/* Forzar ancho del input interno de PrimeReact Password */
+.p-password,
+.p-password-input,
+.p-password input {
+    width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+}
+
+/* Forzar que el input de password ocupe todo el ancho dentro del grupo */
+.p-inputgroup .p-password {
+    flex: 1 1 0%;
+    width: 1% !important;
+    min-width: 0 !important;
+}
+
+.p-inputgroup .p-password-input,
+.p-inputgroup .p-password input {
+    width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+}
+
+.p-inputgroup input,
+.p-inputgroup .p-password-input {
+    border-radius: 8px !important;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #adb3eb !important;
+}

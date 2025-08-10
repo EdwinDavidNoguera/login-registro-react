@@ -1,0 +1,18 @@
+/* Ajusta el tamaño de la barra y el texto del feedback */
+.p-password-panel {
+  max-width: 200px; /* ancho menor */
+  font-size: 0.8rem; /* texto más pequeño */
+  padding: 0.25rem; /* menos padding */
+  margin-top: 0.25rem; /* menos espacio arriba */
+  z-index: 1000; /* para que no tape otros elementos */
+}
+
+.p-password-meter {
+  height: 1px; /* barra más fina */
+  margin-bottom: 0.25rem;
+}
+
+.p-password-info {
+  margin: 0;
+  line-height: 1.2;
+}
